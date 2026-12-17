@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Netrace Security</title>
+    <title>[Your Name] | Netrace Security</title>
 
-    
+    <!-- Golden Plus Favicon -->
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><text y='20' font-size='22' font-weight='bold' fill='%23d97706'>+</text></svg>">
 
-    
+    <!-- Pro Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@500;700;800;900&display=swap" rel="stylesheet">
@@ -23,12 +23,12 @@
                         mono: ['"JetBrains Mono"', 'monospace'],
                     },
                     colors: {
-                        obsidian: '#0b0f17',     
-                        amberGold: '#d97706',    
-                        amberDarkGold: '#b45309',
-                        subtleBorder: '#cbd5e1',  
-                        silverBg: '#e2e8f0',     
-                        silverCard: '#ffffff',   
+                        obsidian: '#0b0f17',     /* Dark Text & Contrast Elements */
+                        amberGold: '#d97706',    /* Rich Amber Yellow Accent */
+                        amberDarkGold: '#b45309',/* Slightly Darker Flaky Gold for Nav Links */
+                        subtleBorder: '#cbd5e1',  /* Soft Silver/Slate Border */
+                        silverBg: '#e2e8f0',     /* Soft Anti-Glare Slate Canvas */
+                        silverCard: '#ffffff',   /* Clean White Premium Card Surface */
                     }
                 }
             }
@@ -44,7 +44,7 @@
         .glow-box {
             box-shadow: 0 0 25px -5px rgba(217, 119, 6, 0.15);
         }
-        
+        /* Native-fast header without expensive blur shaders */
         .header-glass {
             background: rgba(241, 245, 249, 0.92);
             box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
@@ -53,20 +53,20 @@
 </head>
 <body class="antialiased selection:bg-amber-400 selection:text-obsidian min-h-screen flex flex-col justify-between bg-silverBg text-slate-800 font-sans dot-pattern pb-8">
 
-    
+    <!-- Header Navigation -->
     <header class="sticky top-0 z-50 header-glass border-b border-slate-300/80 w-full h-24">
         <nav class="max-w-7xl mx-auto px-6 lg:px-8 h-full flex justify-between items-center">
 
-            
+            <!-- Logo Branding -->
             <a href="#hero" class="text-2xl font-black tracking-widest text-obsidian uppercase flex items-center gap-3 group">
-                
+                <!-- Plus Icon Accent -->
                 <span class="text-2xl font-black text-amberGold leading-none select-none">+</span>
-                <span class="tracking-tighter font-extrabold text-2xl text-obsidian"></span>
-                
+                <span class="tracking-tighter font-extrabold text-2xl text-obsidian"><span class="text-amberGold">[</span>Your Name<span class="text-amberGold">]</span></span>
+                <!-- Cold, Borderless Tag -->
                 <span class="text-xs font-mono text-slate-600 font-extrabold uppercase tracking-widest pl-1">NETRACE SECURITY</span>
             </a>
 
-            
+            <!-- Navigation Links -->
             <div class="hidden md:flex items-center space-x-10 text-xs font-mono tracking-widest uppercase text-amberDarkGold font-extrabold">
                 <a href="#about" class="hover:text-obsidian transition py-1">About</a>
                 <a href="#capabilities" class="hover:text-obsidian transition py-1">Qualifications</a>
@@ -74,13 +74,13 @@
                 <a href="#contact" class="px-6 py-2.5 bg-obsidian text-white hover:bg-amberGold hover:text-obsidian transition-all duration-300 font-bold tracking-widest rounded-xl shadow-md">Connect</a>
             </div>
 
-            
+            <!-- Mobile Menu Toggle -->
             <button id="menu-btn" class="md:hidden text-obsidian focus:outline-none p-2" aria-label="Toggle Menu">
                 <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
             </button>
         </nav>
 
-        
+        <!-- Mobile Menu -->
         <div id="mobile-menu" class="hidden md:hidden bg-slate-200/90 border-b border-slate-300 px-8 py-8 space-y-5 text-sm font-mono tracking-widest uppercase font-extrabold text-amberDarkGold shadow-lg">
             <a href="#about" class="block hover:text-obsidian">About</a>
             <a href="#capabilities" class="block hover:text-obsidian">Qualifications</a>
@@ -90,23 +90,23 @@
     </header>
 
     <main class="flex-grow">
-        
+        <!-- Hero Section -->
         <section id="hero" class="relative min-h-[85vh] flex items-center justify-center px-6 lg:px-8 border-b border-subtleBorder overflow-hidden">
 
             <div class="max-w-6xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10 py-16">
                 
-                
+                <!-- Left Column: Intro -->
                 <div class="lg:col-span-7 space-y-8 relative">
 
                     <div class="space-y-5">
                         <h1 class="text-6xl sm:text-7xl font-black text-obsidian tracking-tight leading-none uppercase">
-                            
+                            [Your Name]
                         </h1>
                         
-                        
+                        <!-- Clean Unhighlighted Subtitle -->
                         <div>
                             <p class="text-xs font-mono text-amberDarkGold font-extrabold uppercase tracking-widest">
-                                
+                                [ OFFENSIVE SECURITY ]
                             </p>
                         </div>
 
@@ -115,7 +115,7 @@
                         </p>
                     </div>
 
-                    
+                    <!-- CTA Buttons -->
                     <div class="flex flex-wrap gap-4 items-center pt-2">
                         <a href="#contact" class="px-8 py-4 bg-obsidian text-white font-bold text-xs uppercase tracking-widest hover:bg-amberGold hover:text-obsidian transition-all duration-300 rounded-xl shadow-lg">
                             Get In Touch
@@ -126,7 +126,7 @@
                     </div>
                 </div>
 
-                
+                <!-- Right Column: Clean Hacker Terminal Window -->
                 <div class="lg:col-span-5 border border-subtleBorder bg-obsidian text-silverCard rounded-2xl overflow-hidden shadow-2xl glow-box font-mono text-xs">
                     <div class="bg-[#111827] px-4 py-3 border-b border-slate-800 flex items-center justify-between">
                         <div class="flex items-center gap-2">
@@ -155,12 +155,11 @@
             </div>
         </section>
 
-        
+        <!-- Overview Section -->
         <section id="about" class="py-28 max-w-7xl mx-auto px-6 lg:px-8 border-b border-subtleBorder">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
                 <div class="lg:col-span-4 space-y-3">
                     
-                    <h2 class="text-4xl font-black text-obsidian uppercase tracking-tight">How I Work</h2>
                 </div>
                 <div class="lg:col-span-8 space-y-6 text-slate-700 text-xl sm:text-2xl leading-relaxed font-medium">
                     <p>
@@ -173,15 +172,15 @@
             </div>
         </section>
 
-        
+        <!-- NARROW & RIGHT-SHIFTED MASTER CONTAINER -->
         <div class="max-w-3xl mx-4 sm:mx-8 lg:ml-56 xl:ml-80 mt-20 mb-36 relative z-20">
 
             <div class="bg-silverCard border-2 border-subtleBorder rounded-3xl shadow-2xl overflow-hidden relative">
 
-                
+                <!-- Capabilities Section -->
                 <section id="capabilities" class="pt-20 pb-16 px-6 sm:px-10 border-b border-subtleBorder space-y-10 relative overflow-hidden">
                     
-                    
+                    <!-- Top-Left Silver/Slate Translucent Watermark -->
                     <div class="absolute -top-4 -left-6 text-[4.2rem] sm:text-[5.8rem] font-black text-slate-400/20 uppercase tracking-tighter pointer-events-none select-none font-mono z-0 leading-none">
                         QUALIFICATIONS
                     </div>
@@ -191,9 +190,9 @@
                     </div>
 
                     <div class="grid grid-cols-1 gap-6 relative z-10">
-                        
+                        <!-- Certs -->
                         <div class="p-6 bg-slate-100/70 border border-subtleBorder space-y-5 rounded-2xl shadow-sm">
-                            <span class="text-xs font-mono text-amberGold uppercase block font-extrabold tracking-widest"></span>
+                            <span class="text-xs font-mono text-amberGold uppercase block font-extrabold tracking-widest">[ CERTIFICATIONS ]</span>
                             <div class="space-y-3 font-mono text-xs sm:text-sm">
                                 <div class="flex justify-between items-center py-2 border-b border-slate-200">
                                     <div>
@@ -219,9 +218,9 @@
                             </div>
                         </div>
 
-                        
+                        <!-- Toolset -->
                         <div class="p-6 bg-slate-100/70 border border-subtleBorder space-y-5 rounded-2xl shadow-sm">
-                            <span class="text-xs font-mono text-amberGold uppercase block font-extrabold tracking-widest"></span>
+                            <span class="text-xs font-mono text-amberGold uppercase block font-extrabold tracking-widest">[ TECHNICAL TOOLSET ]</span>
                             <div class="flex flex-wrap gap-2.5 font-mono text-xs font-bold">
                                 <span class="px-3.5 py-2 bg-white border border-slate-300 text-obsidian rounded-xl shadow-sm">Linux / Kali</span>
                                 <span class="px-3.5 py-2 bg-white border border-slate-300 text-obsidian rounded-xl shadow-sm">Python 3 Scripting</span>
@@ -235,7 +234,7 @@
                     </div>
                 </section>
 
-                
+                <!-- Research Section -->
                 <section id="research" class="py-16 px-6 sm:px-10 border-b border-subtleBorder space-y-10">
                     <div class="space-y-2">
                         
@@ -244,7 +243,7 @@
 
                     <div class="grid grid-cols-1 gap-6">
                         <div class="p-6 bg-slate-100/70 border border-subtleBorder space-y-4 rounded-2xl shadow-sm">
-                            <span class="text-xs font-mono text-amberGold uppercase font-bold"></span>
+                            <span class="text-xs font-mono text-amberGold uppercase font-bold">[ BUG REPORTS & CVES ]</span>
                             <h3 class="text-xl font-bold text-obsidian uppercase">Vulnerability Reports</h3>
                             <p class="text-base text-slate-700 leading-relaxed font-normal">
                                 Responsible security research finding flaws like broken access controls, bypassed logins, and data exposure in real-world systems.
@@ -252,7 +251,7 @@
                         </div>
 
                         <div class="p-6 bg-slate-100/70 border border-subtleBorder space-y-4 rounded-2xl shadow-sm">
-                            <span class="text-xs font-mono text-amberGold uppercase font-bold"></span>
+                            <span class="text-xs font-mono text-amberGold uppercase font-bold">[ SOFTWARE DEVELOPMENT ]</span>
                             <h3 class="text-xl font-bold text-obsidian uppercase">Custom Security Tools</h3>
                             <p class="text-base text-slate-700 leading-relaxed font-normal">
                                 Open-source Python scripts created to speed up security testing, log checking, and asset discovery during engagements.
@@ -265,7 +264,7 @@
                     </div>
                 </section>
 
-                
+                <!-- Contact Section -->
                 <section id="contact" class="py-16 px-6 sm:px-10 border-b border-subtleBorder space-y-8">
                     <div class="space-y-3">
                         
@@ -284,17 +283,13 @@
                             <span class="text-slate-500 font-medium">GitHub</span>
                             <span class="text-obsidian font-bold">NetraceSec</span>
                         </div>
-                        <div class="flex justify-between items-center py-2">
-                            <span class="text-slate-500 font-medium">Status</span>
-                            <span class="text-amberGold font-bold text-[11px] uppercase px-2.5 py-1 bg-amber-50 border border-amber-300 rounded-lg">Available for Hiring</span>
-                        </div>
                     </div>
                 </section>
 
-                
+                <!-- Footer (Off-White Panel) -->
                 <footer class="py-8 px-6 sm:px-10 bg-slate-100/90 border-t border-slate-200 font-mono text-xs text-slate-600 flex flex-col sm:flex-row justify-between items-center gap-4">
                     <div class="font-bold tracking-wider">
-                         <span class="text-amberGold">/ NETRACE SEC</span>
+                        [Your Name] <span class="text-amberGold">/ NETRACE SEC</span>
                     </div>
                     <div>&copy; 2026. All rights reserved.</div>
                 </footer>
@@ -303,7 +298,7 @@
         </div>
     </main>
 
-    
+    <!-- Interactive Scripts -->
     <script>
         const btn = document.getElementById('menu-btn');
         const menu = document.getElementById('mobile-menu');
@@ -311,7 +306,7 @@
             btn.addEventListener('click', () => { menu.classList.toggle('hidden'); });
         }
 
-        
+        // Anti-Scraper Email Injector
         const u = "yourname";
         const d = "domain.com";
         const emailEl = document.getElementById("email-box");
